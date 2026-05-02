@@ -1,0 +1,6 @@
+git init
+git add .
+git commit -m "proyecto completo"
+git branch -M main
+git remote add origin TU_LINK_GITHUB
+git push -u origin main
